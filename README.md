@@ -11,38 +11,38 @@
 <br>
 
 **Algorithm**<br>
-Step 1: Start the program.
-Step 2: Display the introduction: "WELCOME TO OUR GROCERY STORE!"
+Step 1: Start the program.<br>
+Step 2: Display the introduction: "WELCOME TO OUR GROCERY STORE!"<br>
 Step 3: Initialize arrays to store:
 Grocery item names.
 Units of measurement.
 Selected product numbers.
 Quantities.
 Unit prices.
-Individual product costs.
-Step 4: Display the eight grocery products with their respective numbers using a for loop.
-Step 5: Ask the customer to enter the product number.
+Individual product costs.<br>
+Step 4: Display the eight grocery products with their respective numbers using a for loop.<br>
+Step 5: Ask the customer to enter the product number.<br>
 Step 6: Validate the selection using an if-else statement.
 If valid, proceed to Step 7.
-Otherwise, display an invalid selection message.
-Step 7: Use a switch statement to identify the selected grocery item and assign its price.
-Step 8: Round the reference price to the nearest ten's place.
-Step 9: Ask the customer to enter the required quantity.
+Otherwise, display an invalid selection message.<br>
+Step 7: Use a switch statement to identify the selected grocery item and assign its price.<br>
+Step 8: Round the reference price to the nearest ten's place.<br>
+Step 9: Ask the customer to enter the required quantity.<br>
 Step 10: Calculate the individual product cost using:
-Cost = quantity x price per unit
-Step 11: Store the selected product, quantity, price and cost in their respective arrays.
+Cost = quantity x price per unit<br>
+Step 11: Store the selected product, quantity, price and cost in their respective arrays.<br>
 Step 12: Ask whether the customer wants to purchase another item.
 If yes, repeat the selection process.
-If not, proceed to billing.
+If not, proceed to billing.<br>
 Step 13: Display the final bill in tabular format containing:
 Serial number
 Product
 Quantity
 Price per unit
-Cost
-Step 14: Calculate and display the total bill value by adding the costs of all selected products.
-Step 15: Display a thank-you message.
-Step 16: Stop the program.
+Cost<br>
+Step 14: Calculate and display the total bill value by adding the costs of all selected products.<br>
+Step 15: Display a thank-you message.<br>
+Step 16: Stop the program.<br>
 
 **Conclusion**<br>
 The Grocery Store Management Program successfully demonstrates a simple billing system using C programming. It allows users to select grocery products, enter quantities, calculate individual costs, and generate a final bill. The program makes use of functions, arrays, loops, conditional statements, and switch-case to perform the required operations efficiently.
